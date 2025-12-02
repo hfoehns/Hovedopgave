@@ -1,0 +1,91 @@
+.mockup,
+.mockup * {
+    box-sizing: border-box;
+}
+
+.mockup {
+    background: #ffffff;
+    height: 3558px;
+    position: relative;
+    overflow: hidden;
+}
+
+.opera-snapshot-2025-11-18-125856-www-vestfyns-dk-1 {
+    width: 1440px;
+    height: 3558px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    object-fit: cover;
+    aspect-ratio: 1440/3558;
+}
+
+.opera-snapshot-2025-11-18-125856-www-vestfyns-dk-2 {
+    width: 1440px;
+    height: 87px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    object-fit: cover;
+    aspect-ratio: 1440/87;
+}
+
+.opera-snapshot-2025-11-18-125856-www-vestfyns-dk-3 {
+    width: 1440px;
+    height: 540px;
+    position: absolute;
+    left: 0px;
+    top: 3018px;
+    object-fit: cover;
+    aspect-ratio: 1440/540;
+}
+
+.rectangle-1 {
+    width: 1440px;
+    height: 800px;
+    position: absolute;
+    left: 0px;
+    top: 87px;
+    object-fit: cover;
+}
+
+.start-din-uddannelse-p-dbg {
+    color: #ffffff;
+    text-align: left;
+    font-family: 'Montserrat-Bold', sans-serif;
+    font-size: 64px;
+    font-weight: 700;
+    position: absolute;
+    left: 145px;
+    top: 198px;
+}
+
+.sk-rmbillede-2025-11-18-131607-3 {
+    width: 373px;
+    height: 384px;
+    position: absolute;
+    left: 140px;
+    top: 692px;
+    object-fit: cover;
+    aspect-ratio: 373/384;
+}
+
+.sk-rmbillede-2025-11-18-131607-2 {
+    width: 373px;
+    height: 384px;
+    position: absolute;
+    left: 926px;
+    top: 692px;
+    object-fit: cover;
+    aspect-ratio: 373/384;
+}
+
+.sk-rmbillede-2025-11-18-131607-4 {
+    width: 373px;
+    height: 384px;
+    position: absolute;
+    left: 533px;
+    top: 692px;
+    object-fit: cover;
+    aspect-ratio: 373/384;
+}
